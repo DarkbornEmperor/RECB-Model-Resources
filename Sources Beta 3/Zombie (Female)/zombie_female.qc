@@ -225,7 +225,7 @@ $sequence "to_eat" {
 }
 $sequence "eating" {
 	"zombie_female_anims\eating"
-	ACT_IDLE_HURT 1
+	ACT_CROUCHIDLE 1
 	{ event 1100 7 "bite" }
 	{ event 1100 15 "bite" }
 	{ event 1100 26 "bite" }
@@ -247,7 +247,7 @@ $sequence "knocked_to_floor" {
 }
 $sequence "on_floor" {
 	"zombie_female_anims\on_floor"
-	ACT_IDLE_RELAXED 1
+	ACT_IDLE_HURT 1
 	fps 2
 }
 $sequence "lunge_2" {
