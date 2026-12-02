@@ -15,10 +15,6 @@ $attachment "shell" "line04" 3.50 1.00 -3.00 rotate -0 -90 -180
 
 $illumposition 0 0 0 "line04"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -8 -8 0 8 8 5
-
 $hbox 0 "line04" -48.009998 -8.01 -2.23 13.54 14.33 2.23
 
 $sequence "idle" {

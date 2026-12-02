@@ -12,10 +12,6 @@ $cdmaterials "models\vj_recb\weapons\hammer\"
 
 $illumposition 0 0 0 "joint1"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -8 -8 0 8 8 5
-
 $hbox 0 "joint1" -1.88 -1.69 -6.83 6.09 0.44 7.49
 
 $sequence "idle" {

@@ -16,10 +16,6 @@ $attachment "shell" "joint1" -1.70 0.00 -1.00 rotate 0 -90 90
 
 $illumposition 0 0 0 "joint1"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -8 -8 0 8 8 5
-
 $hbox 0 "joint1" -8.92 0 -7.9 7.64 1.46 6.88
 
 $sequence "idle" {

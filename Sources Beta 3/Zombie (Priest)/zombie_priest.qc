@@ -24,10 +24,6 @@ $attachment "torso" "Bip01 Spine2" -5.50 1.00 0.00 rotate 0 0 90
 
 $illumposition 0 0 0 "Bip01 Pelvis"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -13 -13 0 13 13 72
-
 $hbox 6 "Bip01 L Thigh" 0 -5.69 -3.55 18.709999 3.61 3.43
 $hbox 6 "Bip01 L Calf" 0 -3.77 -2.97 16.959999 2.21 2.41
 $hbox 6 "Bip01 L Foot" -0.07 -2.29 -3.14 3.62 8.17 1.45

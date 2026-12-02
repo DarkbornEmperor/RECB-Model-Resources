@@ -18,10 +18,6 @@ $attachment "eyes" "Object_2" 0.00 7.00 -0.50 rotate 0 90 0
 
 $illumposition 0 0 0 "Object_0"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -13 -13 0 13 13 60
-
 $hbox 3 "Object_0" -8.37 -5.4 -10.8 8.35 5.03 0.57
 $hbox 2 "Object_1" -12.048 -6.26 -2.37 12.168001 7.82 22.200001
 $hbox 1 "Object_2" -6.14 -1.05 -5.49 6.12 9.38 3.67

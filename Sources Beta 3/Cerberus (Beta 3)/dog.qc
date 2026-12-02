@@ -48,10 +48,6 @@ $attachment "lleg" "Object_15" 1.50 -1.00 4.00 rotate 90 90 0
 
 $illumposition 0 0 0 "Object_0"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -13 -13 0 13 13 40
-
 $hbox 3 "Object_0" -5.88 -15.5 -10.39 5.85 3.33 1.75
 $hbox 2 "Object_1" -7 -2.47 -10.67 6.98 21.24 3.79
 $hbox 2 "Object_2" -3.93 -4.46 -2.9 3.91 7.58 10.77

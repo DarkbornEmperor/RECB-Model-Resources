@@ -20,10 +20,6 @@ $contents "solid"
 
 $cdmaterials "models\vj_recb\zombie_head\"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -5 -5 0 5 5 12
-
 $hbox 0 "joint1" -3.23 -0.06 -6.39 3.25 8.61 4.37
 
 $sequence "idle" {

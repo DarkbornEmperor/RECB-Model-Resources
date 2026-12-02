@@ -11,10 +11,6 @@ $contents "solid"
 
 $cdmaterials "models\vj_recb\james\"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -5 -5 0 5 5 12
-
 $hbox 0 "joint1" -3.73 -0.03 -6.21 3.88 9.16 5.95
 
 $sequence "idle" {

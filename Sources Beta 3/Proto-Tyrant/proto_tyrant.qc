@@ -19,10 +19,6 @@ $attachment "rhand" "general R Hand" 24 -2 8.5
 
 $illumposition 0 0 0 "general Spine"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -16 -16 0 16 16 100
-
 $hbox 3 "general Spine" -7.938 -8.05 -10.304 7.392 8.176 10.276
 $hbox 2 "general Spine1" 0 -14.518 -5.935999 6.438826 0 5.908
 $hbox 2 "general Spine2" 0 -0.005279 -8.344 8.241299 8.707999 8.33

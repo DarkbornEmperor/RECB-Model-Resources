@@ -16,10 +16,6 @@ $attachment "eyes" "Bip01 Head" -1.00 -4.00 -0.55 rotate 0 -20 90
 
 $illumposition 0 0 0 "Bip01 Pelvis"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -13 -13 0 13 13 60
-
 $hbox 3 "Bip01 Spine" -5.229 -6.937 -7.84 4.592 5.544 8.351
 $hbox 2 "Bip01 Spine1" 0 -8.078 -7.308 13.195 6.65 7.819
 $hbox 2 "Bip01 Spine2" 0 -7.335999 -7.896 15.553999 9.639 8.05

@@ -16,10 +16,6 @@ $attachment "eyes" "Bip01 Head" 7.50 5.00 0.00 rotate 0 90 90
 
 $illumposition 0 0 0 "Bip01 Pelvis"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -16 -16 0 16 16 90
-
 $hbox 6 "Bip01 L Thigh" -1 -7.690001 -5.55 31.709999 7.61 5.43
 $hbox 6 "Bip01 L Calf" 8 -1.77 -5.97 18.959999 4.21 -0.59
 $hbox 6 "Bip01 L Foot" -1.07 -0.29 -4.14 4.62 14.17 2.45

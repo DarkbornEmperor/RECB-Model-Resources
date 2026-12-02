@@ -16,10 +16,6 @@ $attachment "eyes" "bip01 head" 0 0 0 rotate 0 0 90
 
 $illumposition 0 0 0 "bip01 pelvis"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -5 -5 0 5 5 90
-
 $hbox 3 "bip01 pelvis" -1.749431 -5.488172 -6.138349 6.544687 4.242591 3.728438
 $hbox 7 "bip01 r leg" -1.37 -1.31 -1.63 1.27 0.42 0.62
 $hbox 6 "bip01 l leg" -1.37 -1.75 -1.41 1.52 0.49 0.42

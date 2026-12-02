@@ -12,10 +12,6 @@ $cdmaterials "models\vj_recb\weapons\baseballbat\"
 
 $illumposition 0 0 0 "Crowbar"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -8 -8 0 8 8 5
-
 $hbox 0 "Crowbar" -1.25 -2.17 -22.530001 8.42 2.17 22.549999
 
 $sequence "idle" {

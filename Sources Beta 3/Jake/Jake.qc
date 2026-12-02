@@ -16,10 +16,6 @@ $contents "solid"
 
 $cdmaterials "models\vj_recb\jake\"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -13 -13 0 13 13 72
-
 $hbox 3 "Bip01 Pelvis" -4.69 -4.44 -6.75 4 5.56 6.75
 $hbox 6 "Bip01 L Leg" 2.66 -3.69 -3.09 18.16 4.88 3.31
 $hbox 6 "Bip01 L Leg1" 0.38 -3.97 -2.84 17.6 4 2.94

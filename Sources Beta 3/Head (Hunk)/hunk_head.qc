@@ -11,10 +11,6 @@ $contents "solid"
 
 $cdmaterials "models\vj_recb\hunk_head\" "models\vj_recb\hunk\"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -5 -5 0 5 5 12
-
 $hbox 0 "joint1" -4.2 -0.68 -7.02 4.85 9.69 5.94
 
 $sequence "idle" {

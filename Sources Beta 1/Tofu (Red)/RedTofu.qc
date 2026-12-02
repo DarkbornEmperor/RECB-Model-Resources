@@ -10,10 +10,6 @@ $contents "solid"
 
 $cdmaterials "models\vj_recb\tofu_red\"
 
-$cbox 0 0 0 0 0 0
-
-$bbox -13 -13 0 13 13 72
-
 $hbox 3 "Bip01 Pelvis" -4.69 -4.44 -6.75 4 5.56 6.75
 $hbox 3 "Bip01 Spine1" -3.25 -5.5 -5.5 4.83 5.5 5.5
 $hbox 2 "Bip01 Spine2" -0.06 -5.53 -7.59 8 7 7.59
