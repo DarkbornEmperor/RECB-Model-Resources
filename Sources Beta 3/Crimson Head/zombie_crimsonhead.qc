@@ -200,13 +200,13 @@ $sequence "attack2" {
 $sequence "attack3" {
 	"zombie_crimsonhead_anims\attack3"
 	ACT_MELEE_ATTACK1 5
-	{ event 3 11 "melee" }
+	{ event 1100 11 "melee" }
 	fps 30
 }
 $sequence "attack4" {
 	"zombie_crimsonhead_anims\attack4"
 	ACT_MELEE_ATTACK2 5
-	{ event 3 11 "melee" }
+	{ event 1100 11 "melee" }
 	fps 30
 }
 $sequence "zombie_deadsit" {

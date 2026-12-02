@@ -12,7 +12,7 @@ $contents "solid"
 
 $cdmaterials "models\vj_recb\crow\"
 
-$attachment "eyes" "bip01 head" 0 0 0 rotate 0 0 90
+$attachment "eyes" "bip01 head" 0.00 -0.25 -0.00 rotate -85 -50 -85
 
 $illumposition 0 0 0 "bip01 pelvis"
 

@@ -82,7 +82,7 @@ $sequence "attack1" {
 	"hunter_anims\attack1"
 	ACT_MELEE_ATTACK1 5
 	{ event 1100 10 "melee" }
-	{ event 1100 25 "melee" }
+	//{ event 1100 25 "melee" }
 	fps 35
 }
 $sequence "hunterjump" {
