@@ -238,7 +238,7 @@ $sequence "attack2" {
 $sequence "vomit" {
 	"zombie_anims\vomit"
 	ACT_MELEE_ATTACK2 5
-	{ event 1100 10 "melee" }
+	{ event 1100 10 "vomit" }
 	fps 30
 }
 $sequence "from_eat" {
