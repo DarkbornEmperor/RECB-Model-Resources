@@ -2,7 +2,7 @@
 
 $modelname "crow.mdl"
 
-$origin 0 0 -80
+//$origin 0 0 -80
 
 $model "RECB_Crow" "RECB_crow"
 
@@ -39,12 +39,14 @@ $sequence "walk" {
 	fps 45
 	loop
 	LX
+	origin 0 0 -80
 }
 $sequence "idle" {
 	"crow_anims\idle"
 	ACT_IDLE 50
 	fps 20
 	loop
+	origin 0 0 -80
 }
 $sequence "diesimple" {
 	"crow_anims\diesimple"
@@ -52,11 +54,13 @@ $sequence "diesimple" {
 	{ event 1100 11 "death" }
 	fps 24
 	X
+	origin 0 0 -80
 }
 $sequence "flinch" {
 	"crow_anims\flinch"
 	ACT_SMALL_FLINCH 1
 	fps 20
+	origin 0 0 -80
 }
 $sequence "peck" {
 	"crow_anims\peck"
@@ -65,13 +69,16 @@ $sequence "peck" {
 	{ event 1100 25 "melee" }
 	{ event 1100 37 "melee" }
 	fps 22
+	origin 0 0 -80
 }
 $sequence "floor_idle" {
 	"crow_anims\floor_idle"
 	fps 7
 	loop
+	origin 0 0 -80
 }
 $sequence "floor_takeoff" {
 	"crow_anims\floor_takeoff"
 	fps 24
+	origin 0 0 -80
 }
