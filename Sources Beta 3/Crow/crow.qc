@@ -39,37 +39,32 @@ $sequence "walk" {
 	fps 45
 	loop
 	LX
-	origin 0 0 -80
 }
 $sequence "idle" {
 	"crow_anims\idle"
 	ACT_IDLE 50
 	fps 20
 	loop
-	origin 0 0 -80
 }
 $sequence "diesimple" {
-	"crow_anims\diesimple"
+	"anims\diesimple"
 	ACT_DIESIMPLE 1
 	{ event 1100 11 "death" }
 	fps 24
 	X
-	origin 0 0 -80
 }
 $sequence "flinch" {
 	"crow_anims\flinch"
 	ACT_SMALL_FLINCH 1
 	fps 20
-	origin 0 0 -80
 }
 $sequence "peck" {
-	"crow_anims\peck"
+	"anims\peck"
 	ACT_MELEE_ATTACK1 5
 	{ event 1100 18 "melee" }
 	{ event 1100 25 "melee" }
 	{ event 1100 37 "melee" }
 	fps 22
-	origin 0 0 -80
 }
 $sequence "floor_idle" {
 	"crow_anims\floor_idle"
