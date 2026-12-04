@@ -247,8 +247,9 @@ $sequence "knocked_to_floor" {
 }
 $sequence "on_floor" {
 	"zombie_female_anims\on_floor"
-	ACT_IDLE_HURT 1
+	ACT_IDLE_RELAXED 1
 	fps 2
+	loop
 }
 $sequence "lunge_2" {
 	"zombie_female_anims\lunge_2"

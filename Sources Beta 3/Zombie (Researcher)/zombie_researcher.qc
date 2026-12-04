@@ -270,6 +270,7 @@ $sequence "on_floor" {
 	"zombie_researcher_anims\on_floor"
 	ACT_IDLE_RELAXED 1
 	fps 2
+	loop
 }
 $sequence "lunge_2" {
 	"zombie_researcher_anims\lunge_2"
