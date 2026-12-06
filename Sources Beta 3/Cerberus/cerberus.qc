@@ -172,7 +172,7 @@ $sequence "jump_window_idle" {
 }
 $sequence "growl" {
 	"cerberus_anims\growl"
-	ACT_SIGNAL1 1
+	ACT_SIGNAL2 1
 	{ event 1100 2 "grow" }
 	fps 25
 	X

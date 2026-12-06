@@ -213,12 +213,12 @@ $sequence "zombie_deadsit" {
 	"zombie_crimsonhead_anims\zombie_deadsit"
     ACT_IDLE_STEALTH 1
 	fps 7
+	loop
 }
 $sequence "zombie_deadstand" {
 	"zombie_crimsonhead_anims\zombie_deadstand"
     ACT_SIGNAL1 1
 	fps 12
-    loop
 }
 $sequence "getup" {
 	"zombie_crimsonhead_anims\getup"

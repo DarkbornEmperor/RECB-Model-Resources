@@ -5,6 +5,7 @@ $modelname "dog.mdl"
 $origin 0 -20 0
 
 $model "mainbody" "dog_body"
+
 $bodygroup "head"
 {
 	studio "dog_head"
@@ -82,7 +83,7 @@ $sequence "walk" {
 	"dog_anims\walk"
 	ACT_WALK 1
 	{ event 1100 2 "step" }
-	{ event 1100 40 'step" }
+	{ event 1100 40 "step" }
 	fps 30
 	loop
 	LX
@@ -190,6 +191,6 @@ $sequence "to_growl" {
 }
 $sequence "growl" {
 	"dog_anims\growl"
-	ACT_SIGNAL1 1
+	ACT_SIGNAL2 1
 	fps 30
 }

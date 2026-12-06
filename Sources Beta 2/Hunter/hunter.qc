@@ -196,6 +196,7 @@ $sequence "drop_scream" {
 }
 $sequence "scream" {
 	"hunter_anims\scream"
+	ACT_SIGNAL1 1
 	fps 24
 }
 $sequence "ceilingfall_idl2" {
