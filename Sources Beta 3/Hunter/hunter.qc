@@ -129,7 +129,7 @@ $sequence "walk" {
 }
 $sequence "run" {
 	"hunter_anims\run"
-	ACT_WALK 1
+	ACT_RUN 1
 	{ event 1100 0 "step" }
 	{ event 1100 11 "step" }
 	fps 30

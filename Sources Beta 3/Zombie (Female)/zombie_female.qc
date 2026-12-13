@@ -320,7 +320,7 @@ $sequence "legless_fall" {
 }
 $sequence "legless_idle" {
 	"zombie_female_anims\legless_idle"
-	ACT_CROUCHIDLE 50
+	ACT_IDLE_HURT 50
 	fps 24
 	loop
 }
