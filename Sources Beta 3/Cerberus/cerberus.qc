@@ -13,7 +13,7 @@ $bodygroup "dog"
 
 $eyeposition 0 0 32
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

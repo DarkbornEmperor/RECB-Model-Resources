@@ -4,7 +4,7 @@ $modelname "crimsonhead_player.mdl"
 
 $model "crimhead" "crimhead"
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

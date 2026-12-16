@@ -34,7 +34,7 @@ $bodygroup "rightleg"
 
 $eyeposition 0 0 64
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

@@ -32,7 +32,7 @@ $bodygroup "larm"
 
 $eyeposition 0 0 55
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

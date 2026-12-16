@@ -6,7 +6,7 @@ $model "zombiepriest" "priest"
 
 $eyeposition 0 0 72
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

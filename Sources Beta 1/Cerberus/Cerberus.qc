@@ -6,7 +6,7 @@ $origin 0 -15 0
 
 $model "body" "doggy_model"
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

@@ -22,7 +22,7 @@ $texturegroup "skinfamilies"
 	{ "map3.bmp" }
 }
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

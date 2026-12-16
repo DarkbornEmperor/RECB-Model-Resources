@@ -14,7 +14,7 @@ $texturegroup "skinfamilies"
 	{ "zombie_test6.bmp" }
 }
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 

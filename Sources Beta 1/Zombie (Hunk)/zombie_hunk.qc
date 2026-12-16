@@ -5,7 +5,7 @@ $modelname "zombie_hunk.mdl"
 
 $model "zombieRECB" "zombie"
 
-$surfaceprop "flesh"
+$surfaceprop "zombieflesh"
 
 $contents "solid"
 
