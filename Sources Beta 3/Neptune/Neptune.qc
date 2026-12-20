@@ -17,7 +17,7 @@ $contents "solid"
 
 $cdmaterials "models\vj_recb\neptune\"
 
-$attachment "eyes" "Bip01 Head" 5.00 5.50 3.00 rotate 0 0 90
+$attachment "eyes" "Bip01 Head" 5.00 5.50 2.00 rotate 0 80 90
 
 $illumposition 0 0 0 "Bip01 Pelvis"
 
